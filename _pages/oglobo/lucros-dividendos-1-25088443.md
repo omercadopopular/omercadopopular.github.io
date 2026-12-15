@@ -39,10 +39,12 @@ author_profile: true
 
 <p> E quais serão as consequências econômicas de uma redução no imposto sobre PJ concomitante a um aumento no imposto de PF sobre os mais ricos? Tudo depende de como o projeto for implementado, mas a literatura científica traz algumas sugestões. </p>
 
-<p> Um estudo recente de Eric Ohrn sugere que uma redução no imposto sobre PJ pode aumentar o investimento. Além disso, essa mesma redução pode significar preços mais baixos, já que cerca de um terço dos impostos sobre PJ são repassados aos consumidores. </p>
+<p> Um <a href="https://ericohrn.sites.grinnell.edu/files/DPAD/DPAD_AEJ_Pol.pdf" title="Referência acrescentada na republicação">estudo recente de Eric Ohrn</a> sugere que uma redução no imposto sobre PJ pode aumentar o investimento. Além disso, essa mesma redução pode significar preços mais baixos, já que <a href="https://www.nber.org/papers/w27058" title="Referência acrescentada na republicação">cerca de um terço dos impostos sobre PJ</a> são repassados aos consumidores. </p>
 
 <p> Ao mesmo tempo, outro trabalho, de Owen Zidar, indica que aumentar impostos de PF sobre os 10% mais ricos tem baixo impacto econômico. Ou seja, há razões para ficar esperançoso com a proposta. </p>
 
 <p> Há diversos outros aspectos da proposta do governo cuja análise não cabe nesta coluna. A proposta de fim da isenção de lucros e dividendos, contudo, é positiva, apesar de persistirem distorções. Corrigir essas distorções deveria ser o foco do Congresso. </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

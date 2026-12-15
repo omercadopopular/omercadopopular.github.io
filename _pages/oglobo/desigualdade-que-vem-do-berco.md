@@ -33,12 +33,14 @@ author_profile: true
 
 <p> E quais são as soluções para isso? Obviamente, não há uma resposta simples a essa pergunta. Mas experimentos na educação de primeira infância iluminam alguns possíveis caminhos. </p>
 
-<p> Recentemente, um grupo de pesquisadores que inclui os brasileiros Lycia Lima, Pedro Olinto e Ricardo Paes de Barros analisou os efeitos de uma loteria que deu acesso gratuito a creches para famílias pobres do Rio de Janeiro. Como o benefício era aleatorizado, as diferenças entre os que receberam e não receberam o benefício são causadas pelo acesso a creche — e não como mera correlação. </p>
+<p> Recentemente, um grupo de pesquisadores que inclui os brasileiros <a href="https://www.nber.org/papers/w30653" title="Referência acrescentada na republicação">Lycia Lima, Pedro Olinto e Ricardo Paes de Barros</a> analisou os efeitos de uma loteria que deu acesso gratuito a creches para famílias pobres do Rio de Janeiro. Como o benefício era aleatorizado, as diferenças entre os que receberam e não receberam o benefício são causadas pelo acesso a creche — e não como mera correlação. </p>
 
 <p> O estudo mostra que, durante vários anos, as crianças que receberam esse tipo de apoio na primeira infância eram mais altas, mais bem nutridas e tinham melhores índices cognitivos do que as que não receberam. Um efeito importante do programa é o fato de as creches liberarem irmãos, mães e avós do trabalho doméstico — podendo assim trabalhar fora e aumentar a renda da família. </p>
 
 <p> Tal estudo replica no Brasil resultados similares de estudos em países ricos. Você já leu sobre eles nestas páginas (“O Direito de Sonhar”, 29/01/2022). Em comum, eles mostram que intervenções na primeira infância têm impactos substantivos sobre crianças que crescem em lares pobres, amenizando algumas das amarras que as prendem naquela situação. </p>
 
 <p> O Brasil é muito desigual. Mas há algo além: nossa desigualdade é persistente, o que impede que gerações de brasileiros escapem das suas circunstâncias. Se quisermos construir uma sociedade em que o destino de uma criança não esteja sacramentado antes de ela nascer, é prioritário atacar a desigualdade que vem de berço. </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

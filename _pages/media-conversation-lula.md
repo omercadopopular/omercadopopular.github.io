@@ -103,4 +103,7 @@ author_profile: true
   <p>This article is republished from <a href="https://theconversation.com">The Conversation</a> under a Creative Commons license. Read the <a href="https://theconversation.com/brazils-economic-challenges-are-again-lulas-to-tackle-this-time-around-theyre-more-daunting-197673">original article</a>.</p>
 </div>
 
+<p>Original cover photograph: <a href="https://www.gettyimages.com/detail/news-photo/brazils-president-luiz-inacio-lula-da-silva-gestures-during-news-photo/1246116883?adppopup=true">Mauro Pimentel/AFP via Getty Images</a>.</p>
+
 Reprodução pelo autor por cortesia de The Conversation.
+

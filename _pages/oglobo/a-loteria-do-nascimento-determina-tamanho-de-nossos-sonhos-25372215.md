@@ -41,12 +41,14 @@ author_profile: true
 
 <p> Como a seleção foi aleatorizada, qualquer efeito estimado pode ser corretamente interpretado como um efeito causal (não apenas correlação) da pré-escola. </p>
 
-<p> Recentemente, outro estudo feito por uma equipe multidisciplinar de pesquisadores demonstrou que dar dinheiro para mães pobres causa maior atividade cerebral em bebês. Eles usaram dados do programa “Baby’s First Years” (Primeiros Anos do Bebê), que selecionava aleatoriamente mães pobres para receber US$ 4 mil ou US$ 240 por ano. </p>
+<p> Recentemente, outro <a href="https://pubmed.ncbi.nlm.nih.gov/35074878/" title="Referência acrescentada na republicação">estudo feito por uma equipe multidisciplinar de pesquisadores</a> demonstrou que dar dinheiro para mães pobres causa maior atividade cerebral em bebês. Eles usaram dados do programa “Baby’s First Years” (Primeiros Anos do Bebê), que selecionava aleatoriamente mães pobres para receber US$ 4 mil ou US$ 240 por ano. </p>
 
 <p> Depois, avaliaram a atividade cerebral das crianças com um eletroencefalograma. Resultado: os filhos das mães que receberam mais dinheiro demonstraram maior atividade cerebral. </p>
 
 <p> Tudo isso indica que, mesmo em uma idade muito baixa, as circunstâncias socioeconômicas condicionam nossa vida. </p>
 
 <p> Eu tive sorte: quando criança, pude sonhar. Hoje tenho consciência de que a loteria do nascimento determina nossas circunstâncias. E, segundo a melhor evidência disponível, nossas circunstâncias condicionam o tamanho dos nossos sonhos. Reduzir a pobreza e investir em educação, em especial na primeira infância, é dar às nossas crianças o direito de sonhar. </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

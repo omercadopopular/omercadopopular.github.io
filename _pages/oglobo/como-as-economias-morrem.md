@@ -21,7 +21,7 @@ author_profile: true
 
 <p> O abuso de poder também foi característico do regime desde seu início. Por exemplo, o governo deliberadamente divulgou listas de funcionários públicos e beneficiários de programa sociais que assinaram pedidos de recall (referendo para destituição) contra o mandato de Chávez. </p>
 
-<p> Num bom estudo, quatro economistas mostram que pessoas cujos nomes foram divulgados tiveram queda relativa de 5% em seus salários e 1,5% em sua probabilidade de emprego. </p>
+<p> <a href="https://www.nber.org/papers/w14923" title="Referência acrescentada na republicação">Num bom estudo</a>, quatro economistas mostram que pessoas cujos nomes foram divulgados tiveram queda relativa de 5% em seus salários e 1,5% em sua probabilidade de emprego. </p>
 
 <p> A repressão política também começou na mesma época. Ainda em 2002, durante a greve geral contra o governo que iniciava os pedidos de recall, sedes de meios de comunicação foram incendiadas, diversas pessoas foram presas e pelo menos três foram mortas por motivos políticos. </p>
 
@@ -46,5 +46,7 @@ author_profile: true
 <p> Como gritar em defesa da democracia e do desenvolvimento, como feito na última eleição, quando se toma o lado do Estado autoritário frente a um povo desarmado, desamparado e desafortunado? Contemporizar ou silenciar, como têm feito diversos de nossos políticos, fragiliza nosso próprio contexto. </p>
 
 <p> Outros líderes da esquerda sul-americana, como Boric e Petro, parecem compreender isso. Oxalá os nossos também mudem de curso a tempo. </p>
+
+<p><small><em>Nota do arquivo. O link para o estudo foi acrescentado na republicação. A versão do NBER estima uma queda de 1,5 ponto percentual na taxa de emprego. A <a href="https://www.aeaweb.org/articles?id=10.1257/app.3.2.196">versão publicada na revista</a> estima 1,3 ponto percentual.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

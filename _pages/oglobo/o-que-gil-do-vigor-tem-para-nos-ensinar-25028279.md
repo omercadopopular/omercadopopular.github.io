@@ -39,7 +39,7 @@ author_profile: true
 
 <p> Mas ela também ajuda a explicar por que alguns países são prósperos e outros não. Afinal, em países onde há muitas pessoas com grande estoque de capital humano, a renda média tende a ser maior. </p>
 
-<p> Num importante estudo, os economistas Lutz Hendricks e Todd Schoellman estimaram que 60% das diferenças de renda per capita entre países podem ser explicadas por diferenças no nível de capital humano acumulado pelos trabalhadores dos diferentes países. </p>
+<p> Num importante estudo, os economistas <a href="https://academic.oup.com/qje/article-abstract/133/2/665/4705908" title="Referência acrescentada na republicação">Lutz Hendricks e Todd Schoellman</a> estimaram que 60% das diferenças de renda per capita entre países podem ser explicadas por diferenças no nível de capital humano acumulado pelos trabalhadores dos diferentes países. </p>
 
 <p> Usando uma metodologia similar, os professores Luiz Mário Brotherhood, Pedro Cavalcanti e Cezar Santos demonstram que essa relação também ajuda a explicar variações de renda dentro do Brasil. Eles estimam que ao menos 25% da diferença de renda entre estados brasileiros se explica por discrepâncias em capital humano. </p>
 
@@ -47,12 +47,14 @@ author_profile: true
 
 <p> <strong>Zeina Latif:</strong> <a href="https://oglobo.globo.com/economia/silencio-ensurdecedor-sobre-educacao-25013126">Silêncio ensurdecedor sobre a educação</a> </p>
 
-<p> O economista Raj Chetty e seus coautores demonstraram que, nos Estados Unidos, crianças expostas a vizinhos inventores têm maior probabilidade de se tornarem inventoras quando adultas, tudo o mais constante. O exemplo e a representatividade importam. Lá, como cá, muitos, sem ter alguém que se pareça consigo como exemplo, não se atrevem a sonhar. </p>
+<p> O economista Raj Chetty e seus coautores demonstraram que, nos Estados Unidos, <a href="https://www.nber.org/papers/w24062" title="Referência acrescentada na republicação">crianças expostas a vizinhos inventores</a> têm maior probabilidade de se tornarem inventoras quando adultas, tudo o mais constante. O exemplo e a representatividade importam. Lá, como cá, muitos, sem ter alguém que se pareça consigo como exemplo, não se atrevem a sonhar. </p>
 
 <p> É difícil quantificar o número de jovens que sequer tentam trilhar o caminho de Gilberto, seja por falta de opção, por falta de exemplo ou por considerar este um sonho inexequível por tão distante. </p>
 
 <p> Mas, por todos os motivos listados acima, parece claro que o fato de perdermos tantos jovens pelo caminho é ruim não somente em termos de desigualdade social, mas também para eficiência econômica. </p>
 
 <p> O que Gil do Vigor nos recorda é que o vigor do acesso universal à educação é um elemento necessário para superar o fosso da desigualdade social e forjar uma sociedade mais próspera. Somos todos mais pobres por termos poucos Gilbertos. </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

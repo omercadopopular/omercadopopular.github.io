@@ -32,7 +32,7 @@ author_profile: true
 
 <p> Um argumento comumente utilizado diante desses dados é que a biologia explicaria essas diferenças. À primeira vista, essa narrativa não parece absurda. Afinal, o parto e a amamentação recaem sobre as mulheres. </p>
 
-<p> Contudo, os dados indicam que esse componente biológico é pequeno. O mesmo grupo de pesquisadores recentemente publicou um estudo com dados dinamarqueses em que se mede o imposto maternidade para filhos biológicos e adotivos. </p>
+<p> Contudo, os dados indicam que esse componente biológico é pequeno. O mesmo grupo de pesquisadores recentemente publicou um <a href="https://www.nber.org/papers/w27130" title="Referência acrescentada na republicação">estudo com dados dinamarqueses</a> em que se mede o imposto maternidade para filhos biológicos e adotivos. </p>
 
 <p> Embora haja um efeito de queda nos rendimentos um pouco maior nos dois primeiros anos após o parto para filhos biológicos, no médio prazo o efeito é idêntico. </p>
 
@@ -51,5 +51,7 @@ author_profile: true
 <p> O trabalho também mostra que o Brasil tem um imposto maternidade maior do que o esperado para o seu nível de desenvolvimento. A penalidade de rendimento sobre as mulheres nos dez anos após a maternidade é de 25% na média de países com renda similar a nossa. No Brasil, ela é de 38%. </p>
 
 <p> Como visto, longe de ser um debate puramente moral, como pensa Damares, normas sociais têm impactos econômicos reais. Ao empurrar as mulheres para fora do mercado de trabalho, elas acabam induzindo menor geração de riqueza no país. Nossas filhas se tornam mais pobres, mas nossos filhos também. </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

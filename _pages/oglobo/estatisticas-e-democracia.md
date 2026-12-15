@@ -11,7 +11,7 @@ author_profile: true
 
 *Edição online publicada por O Globo.*
 
-<p> Nas últimas semanas, a polêmica envolvendo o nome do indicado pelo<a href="https://oglobo.globo.com/busca/click?q=m%C3%A1rcio+pochmann&amp;p=1&amp;r=1691811062798&amp;u=https%3A%2F%2Foglobo.globo.com%2Feconomia%2Fnoticia%2F2023%2F08%2F08%2Fmarcio-pochmann-e-nomeado-como-presidente-do-ibge.ghtml&amp;syn=False&amp;key=0bbf483b633a4262df15c45adb29634b"> presidente Lula para a presidência do IBGE, Marcio Pochmann</a>, acabou por deixar em segundo plano a discussão da relevância do trabalho do órgão para a democracia. Experiências de alguns de nossos vizinhos latino-americanos ressaltam este papel e podem ajudar a aprofundar a discussão no Brasil. </p>
+<p> Nas últimas semanas, a polêmica envolvendo o nome do indicado pelo<a href="https://oglobo.globo.com/economia/noticia/2023/08/08/marcio-pochmann-e-nomeado-como-presidente-do-ibge.ghtml"> presidente Lula para a presidência do IBGE, Marcio Pochmann</a>, acabou por deixar em segundo plano a discussão da relevância do trabalho do órgão para a democracia. Experiências de alguns de nossos vizinhos latino-americanos ressaltam este papel e podem ajudar a aprofundar a discussão no Brasil. </p>
 
 <p> Para a maioria dos brasileiros, de fato, o IBGE parece um instituto técnico distante. Ele é responsável por coisas supertécnicas, como a “série encadeada do Produto Interno Bruto real com ajuste sazonal” – que, para o leitor curioso, é a série estatística de referência que é divulgada quando falamos que a economia do Brasil cresceu ou encolheu. </p>
 

@@ -28,11 +28,11 @@ author_profile: true
          </p>
 
 <p>
-          Em 1994, os economistas David Card e Alan Krueger publicaram um estudo em que comparavam os salários de trabalhadores em cidades ao longo da divisa de dois estados. Um estado aumentou o salário mínimo, enquanto o outro o manteve constante.
+          Em 1994, os economistas <a href="https://www.nber.org/papers/w4509" title="Referência acrescentada na republicação">David Card e Alan Krueger</a> publicaram um estudo em que comparavam os salários de trabalhadores em cidades ao longo da divisa de dois estados. Um estado aumentou o salário mínimo, enquanto o outro o manteve constante.
          </p>
 
 <p>
-          Ou seja, o novo salário mínimo só valia em uma parte da cidade. Ao contrário do previsto pela teoria descrita acima, não se observou redução relativa de emprego no lado da divisa onde ocorreu o aumento. Posteriormente, três economistas ampliaram essa comparação para todos os aumentos de salário mínimo estadual entre 1990 e 2006.
+          Ou seja, o novo salário mínimo só valia em uma parte da cidade. Ao contrário do previsto pela teoria descrita acima, não se observou redução relativa de emprego no lado da divisa onde ocorreu o aumento. Posteriormente, <a href="https://irle.berkeley.edu/wp-content/uploads/2010/11/Minimum-Wage-Effects-Across-State-Borders-1.pdf" title="Referência acrescentada na republicação">três economistas ampliaram essa comparação</a> para todos os aumentos de salário mínimo estadual entre 1990 e 2006.
          </p>
 
 <p>
@@ -52,7 +52,7 @@ author_profile: true
          </p>
 
 <p>
-          Por exemplo, as economistas Ellora Derenoncourt e Claire Montialoux demonstraram que o salário mínimo contribuiu para a redução da desigualdade salarial entre negros e brancos nos EUA.
+          Por exemplo, as economistas <a href="https://academic.oup.com/qje/article-abstract/136/1/169/5905427" title="Referência acrescentada na republicação">Ellora Derenoncourt e Claire Montialoux</a> demonstraram que o salário mínimo contribuiu para a redução da desigualdade salarial entre negros e brancos nos EUA.
          </p>
 
 <p>
@@ -86,5 +86,7 @@ author_profile: true
 <p>
           A nova economia do salário mínimo conta duas histórias paralelas: como o consenso científico pode evoluir à luz de evidência de melhor qualidade; e como isso pode influenciar positivamente a construção de políticas públicas melhor informadas.
          </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

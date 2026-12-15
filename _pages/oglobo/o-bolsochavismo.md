@@ -29,7 +29,7 @@ author_profile: true
 
 <p> O bolsonarismo também deu privilégios aos militares. Além de retirar a categoria dos ajustes da Reforma da Previdência, que atingiu todos os outros funcionários públicos, o governo federal aumentou os salários de militares e policiais federais. </p>
 
-<p> Como já mostrado nestas páginas <a href="https://oglobo.globo.com/busca/click?q=funcionalismo+na+d%C3%A9cada+perdida&amp;p=0&amp;r=1659147998647&amp;u=https%3A%2F%2Foglobo.globo.com%2Feconomia%2Fcarlos-goes%2Fcoluna%2F2022%2F02%2Ffuncionalismo-na-decada-perdida-25411425.ghtml&amp;t=informacional&amp;d=false&amp;f=false&amp;ss=&amp;o=&amp;cat=&amp;key=55298bbd07ffdf2b107e40cf9f94a507">(“Funcionalismo na década perdida”)</a>, estas carreiras foram uma das poucas com ganhos reais de salário na última década. </p>
+<p> Como já mostrado nestas páginas <a href="https://oglobo.globo.com/economia/carlos-goes/coluna/2022/02/funcionalismo-na-decada-perdida-25411425.ghtml">(“Funcionalismo na década perdida”)</a>, estas carreiras foram uma das poucas com ganhos reais de salário na última década. </p>
 
 <p> Um terceiro paralelo entre os dois regimes é o esforço para armar seus partidários. </p>
 

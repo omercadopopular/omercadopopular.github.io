@@ -16,11 +16,11 @@ author_profile: true
          </p>
 
 <p>
-          Focalizar a política fiscal nos mais pobres como método de combate a recessões tem respaldo da literatura científica. Um estudo experimental de cinco economistas realizado no Quênia comprovou que cada dólar transferido para os mais pobres em um determinado município causava uma expansão econômica de US$ 2,7 naquela cidade, indicando que a transferência tem amplo “efeito multiplicador” de estímulo econômico.
+          Focalizar a política fiscal nos mais pobres como método de combate a recessões tem respaldo da literatura científica. Um <a href="https://www.nber.org/papers/w26600" title="Referência acrescentada na republicação">estudo experimental de cinco economistas</a> realizado no Quênia comprovou que cada dólar transferido para os mais pobres em um determinado município causava uma expansão econômica de US$ 2,7 naquela cidade, indicando que a transferência tem amplo “efeito multiplicador” de estímulo econômico.
          </p>
 
 <p>
-          Outro estudo recente, de Owen Zidar, indica que reduzir impostos sobre os 10% mais ricos têm baixo impacto econômico, enquanto reduzir impostos dos mais pobres estimula a economia de forma substancial.
+          Outro <a href="https://www.nber.org/papers/w21035" title="Referência acrescentada na republicação">estudo recente, de Owen Zidar</a>, indica que reduzir impostos sobre os 10% mais ricos têm baixo impacto econômico, enquanto reduzir impostos dos mais pobres estimula a economia de forma substancial.
          </p>
 
 <p>
@@ -32,7 +32,7 @@ author_profile: true
          </p>
 
 <p>
-          Neste contexto, o auxílio emergencial brasileiro, que focaliza a transferência nos mais vulneráveis, é superior aos cheques distribuídos pelo governo americano para a maioria da população. Como previsto pela lógica descrita acima, mais de um terço da transferência de renda americana se transformou em poupança, de acordo com estudo de economistas do banco central dos EUA.
+          Neste contexto, o auxílio emergencial brasileiro, que focaliza a transferência nos mais vulneráveis, é superior aos cheques distribuídos pelo governo americano para a maioria da população. Como previsto pela lógica descrita acima, mais de um terço da transferência de renda americana se transformou em poupança, de acordo com <a href="https://libertystreeteconomics.newyorkfed.org/2020/10/how-have-households-used-their-stimulus-payments-and-how-would-they-spend-the-next/" title="Referência acrescentada na republicação">estudo de economistas do banco central dos EUA</a>.
          </p>
 
 <p>
@@ -82,5 +82,7 @@ author_profile: true
 <p>
           Desta vez, por uma série de acontecimentos fortuitos, escolhemos os pobres como setor estratégico — e a pobreza caiu substancialmente. Esta é a principal lição da pandemia para a política econômica.
          </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

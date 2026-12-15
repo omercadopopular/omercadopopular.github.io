@@ -25,7 +25,7 @@ author_profile: true
 
 <p> O motivo dessa convergência sobre quais são os fatos é que todos eles falam uma língua comum: o método científico. Quando bem utilizado, ele nos ajuda a isolar os impactos de políticas específicas na realidade complexa que nos cerca, separando correlação de causalidade. </p>
 
-<p> Alguns dos programas mais efetivos são aqueles que muitas vezes sequer são pensados como políticas de combate à criminalidade. Um trabalho de Rodrigo Soares, Rafael Dix-Carneiro e coautores, publicado alguns anos atrás, demonstra que choques negativos no mercado de trabalho, que reduzem o emprego, levam ao aumento da criminalidade. </p>
+<p> Alguns dos programas mais efetivos são aqueles que muitas vezes sequer são pensados como políticas de combate à criminalidade. Um trabalho de <a href="https://www.nber.org/papers/w23400" title="Referência acrescentada na republicação">Rodrigo Soares, Rafael Dix-Carneiro e coautores</a>, publicado alguns anos atrás, demonstra que choques negativos no mercado de trabalho, que reduzem o emprego, levam ao aumento da criminalidade. </p>
 
 <p> Por isso, políticas que facilitem a geração de empregos provavelmente terão um impacto também na área de segurança pública. </p>
 
@@ -46,5 +46,7 @@ author_profile: true
 <p> É claro que a visão prática importa. Mas isso não significa que as próprias polícias não possam se beneficiar da evidência empírica. Diversas lideranças da área já se convenceram disso e querem a criação de bases de dados nacionais; a sistematização de procedimentos; o uso de georreferenciamento para o combate ao crime; e as próprias câmeras nos uniformes. </p>
 
 <p> Neste debate, a despeito do maniqueísmo eleitoral, a disputa não é entre ficar ao lado dos policiais ou dos bandidos. É sobre como vamos achar a melhor forma de dar segurança aos brasileiros: com ou sem ajuda da ciência. A escolha é do eleitor. </p>
+
+<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.
