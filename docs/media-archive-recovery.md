@@ -50,3 +50,9 @@ Six entries still need a publisher URL or usable publisher copy. Public searches
 - A nova economia do salário mínimo. The prior ledger records an external reproduction.
 
 For each authorized archive addition, record the edition (publisher web, publisher print or author manuscript), source URL or supplied filename, publication date when applicable, and scope of republication permission. Record figure and caption permissions alongside the individual assets. A subscription establishes access to the web edition. The current draft contains citation and provenance updates pending receipt of reusable copies or confirmation of the scope of permission.
+
+## Follow-up republication
+
+All six previously unresolved O Globo references opened on a later pass. Four redirected to current web editions and two opened legacy web editions. All six were republished with their original links and credits. The lockdown column includes its captioned O Globo graphic. The print-archive search surfaced an Economics page dated 31 July 2021, but the web edition supplied the verified Olympics text used in the archive.
+
+The Conversation article was republished from its publisher-provided CC BY-ND embed with its page-view counter and attribution. The AFP/Getty photo was excluded under the publisher’s image rights guidance. Verification and reuse status for other outlets remain in the recovery ledger.
