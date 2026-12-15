@@ -20,3 +20,9 @@ author_profile: true
 *No independently verified original figures have been deposited.*
 
 [All columns](/media/)
+
+## Published-version source
+
+[Read the external published-text reproduction](https://gilvanmelo.blogspot.com/2023/04/carlos-goes-lula-e-o-xadrez-geoeconomico.html?m=0). Individual post with body and conclusion visible. This is a source link, not a locally deposited or publisher-certified full text.
+
+[Source recovery index](/media/oglobo-sources/)
