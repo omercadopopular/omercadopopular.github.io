@@ -29,13 +29,13 @@ author_profile: true
 
 <p> Dito isso, o que sabemos? Há dois ótimos estudos recentes sobre o assunto. </p>
 
-<p> O primeiro, dos economistas <a href="https://conference.iza.org/conference_files/SummerSchool_2024/baumgartner_e35004.pdf" title="Referência acrescentada na republicação">Erick Baumgartner, Raphael Corbi e Renata Narita</a>, indica que o número de empregados nos setores beneficiados pela desoneração se expandiu em cerca de 5% em relação aos setores não beneficiados. </p>
+<p> O primeiro, dos economistas Erick Baumgartner, Raphael Corbi e Renata Narita, indica que o número de empregados nos setores beneficiados pela desoneração se expandiu em cerca de 5% em relação aos setores não beneficiados. </p>
 
 <p> Igualmente importante, esse efeito está concentrado nas regiões do país onde há muitas empresas — e há maior competição no mercado de trabalho. Em mercados mais concentrados, empresas conseguem se apropriar mais do benefício, sem responder muito em forma de emprego. </p>
 
 <p> Como eu mencionei acima, todos essas estimativas são relativas. Mas, mesmo se elas valessem no agregado, ainda assim não é claro que o custo por emprego seria razoável. Na estimativa dos autores, o custo aproximado por emprego seria, em valores atualizados, de cerca de R$ 80 mil por emprego gerado. </p>
 
-<p> O segundo, do <a href="https://cowles.yale.edu/sites/default/files/2024-05/Lobel-lobel_jmp.pdf" title="Referência acrescentada na republicação">jovem economista Felipe Lobel</a>, tem dados superdetalhados no nível de empresas e empregados. Ele também mostra uma expansão relativa no número empregados das empresas beneficiadas, dessa vez de 9%. </p>
+<p> O segundo, do jovem economista Felipe Lobel, tem dados superdetalhados no nível de empresas e empregados. Ele também mostra uma expansão relativa no número empregados das empresas beneficiadas, dessa vez de 9%. </p>
 
 <p> Mas ele mostra algo bem interessante, que o outro estudo não capturou: os efeitos sobre os salários não são uniformes. Os ganhos relativos sobre os salários são concentrados nos trabalhadores mais ricos, brancos e de alta qualificação. </p>
 
@@ -46,7 +46,5 @@ author_profile: true
 <p> Como em tudo, isso requer algum julgamento de valor. Não temos uma resposta sobre a geração agregada de empregos. Os estudos indicam que a política fez alguns setores se expandirem em relação a outros em termos de empregos e lucros; beneficiou trabalhadores brancos, de alta qualificação e de maiores salários; provavelmente é cara; e seu efeito em cada parte do país depende da competição no mercado de trabalho local. </p>
 
 <p> Deixo o julgamento com o leitor. Mas talvez tão ou mais marcante seja o governo dar marcha ré num marco da Nova Matriz Econômica. Quiçá seja outra guinada. </p>
-
-<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

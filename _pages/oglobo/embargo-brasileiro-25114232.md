@@ -25,7 +25,7 @@ author_profile: true
 
 <p> Além disso, perde-se o intercâmbio internacional que permite a firmas e trabalhadores domésticos terem acesso a novas técnicas e tecnologias. </p>
 
-<p> Tais ganhos em consumo e produtividade são chamados, em economia, de ganhos com o comércio. Há evidência de que eles podem ser grandes. Um influente <a href="https://www.nber.org/papers/w18113" title="Referência acrescentada na republicação">trabalho de Ralph Ossa</a> mostra que, para a maior parte dos países, os ganhos estáticos, via acesso a produtos mais baratos, é maior que 55% do PIB. </p>
+<p> Tais ganhos em consumo e produtividade são chamados, em economia, de ganhos com o comércio. Há evidência de que eles podem ser grandes. Um influente trabalho de Ralph Ossa mostra que, para a maior parte dos países, os ganhos estáticos, via acesso a produtos mais baratos, é maior que 55% do PIB. </p>
 
 <p> Quando incorporados os ganhos dinâmicos, via difusão de ideias e tecnologias, o efeito é ainda maior. Os economistas Paco Buera e Ezra Oberfield estimam que esse mecanismo pode explicar entre 40% a 70% do imenso ganho de renda experimentado por China, Coreia do Sul e Taiwan entre 1960 e 2000. </p>
 
@@ -50,7 +50,5 @@ author_profile: true
 <p> Por fim, há também uma resistência ideológica em reconhecer a realidade dos ganhos com o comércio. A despeito da literatura científica sobre o assunto, muitos políticos e gestores ainda veem as importações como uma perda e não como veículos de ganhos com o comércio. </p>
 
 <p> O exemplo cubano pode ajudar. Quase todos percebem que o embargo imposto contra Cuba limita o bem-estar e prejudica o desenvolvimento da Ilha. Falta a alguns perceberem que o auto-imposto embargo brasileiro tem consequências reais sobre o nosso bem-estar e desenvolvimento. </p>
-
-<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

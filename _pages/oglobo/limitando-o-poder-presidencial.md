@@ -29,7 +29,7 @@ author_profile: true
 
 <p> Se as instituições, ainda que cambaleantes, resistiram, o novo Congresso eleito no último domingo põe em dúvida que isso ocorra no futuro. O presidente conseguiu uma maioria forte o suficiente para aprovar mudanças radicais, inclusive o impeachment de ministros do STF. O Congresso que assume em janeiro deve oferecer pouca resistência a Bolsonaro. </p>
 
-<p> E se Lula ganhar, quais serão as pressões sobre seu governo? Num trabalho recente, o economista político Daniele Girardi mostra que, em eleições apertadas, há uma reação negativa do mercado quando o candidato de esquerda ganha. É o que se chama de “disciplina de mercado”. </p>
+<p> E se Lula ganhar, quais serão as pressões sobre seu governo? <a href="https://pubs.aeaweb.org/doi/pdfplus/10.1257/app.20190292" title="Link do manuscrito do autor">Num trabalho recente</a>, o economista político Daniele Girardi mostra que, em eleições apertadas, há uma reação negativa do mercado quando o candidato de esquerda ganha. É o que se chama de “disciplina de mercado”. </p>
 
 <p> Essa reação ajuda a limitar a capacidade do presidente em promover mudanças radicais. Como demonstra empiricamente a cientista política brasileira Daniela Campello no seu livro “The Politics of Market Discipline in Latin America” (“A política da disciplina de mercado na América Latina”, Cambridge University Press), a disciplina de mercado opera de forma mais intensa em tempos de crise econômica. </p>
 
@@ -42,5 +42,7 @@ author_profile: true
 <p> A isso, soma-se o fato de que o Congresso vai ser majoritariamente de direita, limitando ainda mais a sua ação. </p>
 
 <p> O objetivo de limitar o poder presidencial é legítimo e está na base de boa parte das democracias liberais. Faz sentido votar no candidato sujeito aos maiores limites externos a seu poder. Mas, no equilíbrio de forças atual, a tese mencionada no começo do artigo não parece se sustentar. Na realidade, o contrário parece ser verdade. </p>
+
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

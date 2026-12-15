@@ -37,12 +37,10 @@ author_profile: true
 
 <p> Mas será que eles vão “roubar empregos” dos brasileiros? As leis de oferta e demanda não garantem que um aumento da oferta de trabalhadores vai levar a uma queda dos salários ou a um aumento do desemprego? Não necessariamente. Mesmo em teoria, o resultado é ambíguo: imigrantes também aumentam a demanda por bens e serviços, o que leva a uma maior demanda por empregos. </p>
 
-<p> Empiricamente, o <a href="https://davidcard.berkeley.edu/papers/mariel-impact.pdf" title="Referência acrescentada na republicação">trabalho de David Card</a>, que ganhou o Nobel de Economia este ano, joga luz nessa questão. Ele analisou o seguinte experimento natural: em 1980, Cuba liberou a saída de nacionais do país. Em 6 meses, 125 mil cubanos chegaram nos EUA. </p>
+<p> Empiricamente, o trabalho de David Card, que ganhou o Nobel de Economia este ano, joga luz nessa questão. Ele analisou o seguinte experimento natural: em 1980, Cuba liberou a saída de nacionais do país. Em 6 meses, 125 mil cubanos chegaram nos EUA. </p>
 
 <p> Esse evento aumentou a força de trabalho de Miami em 7%. Apesar dessa grande variação, Card não encontrou nenhum efeito sobre o nível de emprego ou salário dos nativos, dando apoio à tese de que os efeitos da imigração sobre oferta e demanda de trabalho se cancelam. Esse resultado gerou muito debate acadêmico. No último passo desse debate, os economistas Michael Clemens e Jennifer Hunt confirmaram os resultados originais com métodos modernos. </p>
 
 <p> Nosso país de imigrantes já não é tão de imigrantes assim. Nem temos muito imigrantes, nem somos tão receptivos aos que vêm aqui tentar uma vida melhor. A tragédia de Moïse deveria fazer com que trabalhemos para que nossa realidade se aproxime mais daquilo que nós achamos que ela é: um país aberto e receptivo. Os ganhos econômicos associados a isso seriam só um bônus. </p>
-
-<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

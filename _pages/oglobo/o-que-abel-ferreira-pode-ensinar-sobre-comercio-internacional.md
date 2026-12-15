@@ -19,7 +19,7 @@ author_profile: true
 
 <p> Assim como há treinadores de alta competitividade, estudo e experiência (aqueles que estão na Série A do Brasileirão) e de menor qualificação (aqueles que treinam times nas divisões inferiores dos campeonatos estaduais), há também empresas de maior e menor qualidade — seja porque elas têm tecnologias superiores ou porque têm ideias melhores. </p>
 
-<p> Como existem custos diversos para acessar mercados externos, quando ocorre uma liberalização comercial, aquelas empresas que exportam tendem a ser as mais produtivas. Este é um fato empírico observado em quase todos os países. Este fato foi racionalizado em teoria pelo grande economista <a href="https://www.nber.org/papers/w8881" title="Referência acrescentada na republicação">Marc Melitz, professor de Harvard</a>. </p>
+<p> Como existem custos diversos para acessar mercados externos, quando ocorre uma liberalização comercial, aquelas empresas que exportam tendem a ser as mais produtivas. Este é um fato empírico observado em quase todos os países. Este fato foi racionalizado em teoria pelo grande economista Marc Melitz, professor de Harvard. </p>
 
 <p> Nesse sentido, na nossa analogia do mercado dos técnicos de futebol, isso também pode solucionar uma impressão generalizada: os técnicos estrangeiros são melhores do que os brasileiros? Não necessariamente. </p>
 
@@ -33,18 +33,16 @@ author_profile: true
 
 <p> Ou seja, o “efeito seleção” da competição estrangeira é o de aumentar a produtividade média das empresas (ou dos técnicos) no Brasil após uma abertura comercial. </p>
 
-<p> Melitz ficou famoso porque sua teoria foi testada e confirmada empiricamente várias vezes. Num importante estudo, <a href="https://www.nber.org/papers/w7852" title="Referência acrescentada na republicação">a economista Nina Pavcnik</a> usou dados de empresas chilenas e mostrou que a produtividade delas aumentou após a liberalização comercial da década de 1970. </p>
+<p> Melitz ficou famoso porque sua teoria foi testada e confirmada empiricamente várias vezes. Num importante estudo, a economista Nina Pavcnik usou dados de empresas chilenas e mostrou que a produtividade delas aumentou após a liberalização comercial da década de 1970. </p>
 
 <p> No Brasil, os professores Pedro Ferreira e João Rossi documentaram que a produtividade na indústria subiu quando do processo da abertura comercial brasileira na década de 1990. </p>
 
 <p> Hoje, sabemos que há também outros aspectos da abertura comercial. Um deles é o da difusão de ideias e tecnologias. Por exemplo, ao vir para aqui, Abel Ferreira pode usar táticas que os técnicos brasileiros não conhecem, e os locais podem aprender com isso. De forma similar, empresas brasileiras podem aprender de seus fornecedores e clientes e copiar de seus competidores. </p>
 
-<p> Esses efeitos dinâmicos do comércio potencializam os ganhos de produtividade mencionados anteriormente e têm impacto muito grande. Por exemplo, num estudo recente, os professores <a href="https://www.nber.org/papers/w21844" title="Referência acrescentada na republicação">Ezra Oberfield e Paco Buera</a> estimaram que esse mecanismo pode explicar entre 40% a 70% do imensos ganhos de prosperidade pelos quais passaram Coreia do Sul e Taiwan entre 1960 e 2000. </p>
+<p> Esses efeitos dinâmicos do comércio potencializam os ganhos de produtividade mencionados anteriormente e têm impacto muito grande. Por exemplo, num estudo recente, os professores Ezra Oberfield e Paco Buera estimaram que esse mecanismo pode explicar entre 40% a 70% do imensos ganhos de prosperidade pelos quais passaram Coreia do Sul e Taiwan entre 1960 e 2000. </p>
 
 <p> Ou seja, sem inserção desses países no processo de globalização, não teria havido saída deles da armadilha da pobreza. </p>
 
 <p> Fica claro que o fenômeno do aumento do número de técnicos estrangeiros no Brasil é um grande instrumento didático. Em diversos aspectos, as analogias do mercado de treinadores servem para explicar o que ocorre nas trocas comerciais. No comércio internacional, como no futebol, trocas importam e geram benefícios. Não se joga sozinho. </p>
-
-<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

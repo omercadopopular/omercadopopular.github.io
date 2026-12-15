@@ -29,7 +29,7 @@ author_profile: true
 
 <p> Um amigo meu, o cientista político Saulo Saïd (Iuperj), gostava de dizer: se o tripé macroeconômico é neoliberal, Lula foi campeão de neoliberalismo no Brasil. </p>
 
-<p> Essa adesão às políticas do antecessor não foi aleatória. Lula era consciente de que a história de ambivalência dele e de seu partido — que ainda em 1998 chamavam o Plano Real de “fantasia” — depunha contra eles. A reinvenção de Lula em Lulinha-paz-e-amor e a Carta ao Povo Brasileiro, que marcaram a promessa de um continuísmo e não de ruptura, se materializavam nas políticas do começo do novo governo. </p>
+<p> Essa adesão às políticas do antecessor não foi aleatória. Lula era consciente de que a história de ambivalência dele e de seu partido — que ainda em 1998 chamavam o Plano Real de “<a href="https://www1.folha.uol.com.br/fsp/brasil/fc02079816.htm" title="Link do manuscrito do autor">fantasia</a>” — depunha contra eles. A reinvenção de Lula em Lulinha-paz-e-amor e a Carta ao Povo Brasileiro, que marcaram a promessa de um continuísmo e não de ruptura, se materializavam nas políticas do começo do novo governo. </p>
 
 <p> Mas, então, havia um alicerce sobre o qual era possível, com um mínimo esforço, manter o barco flutuando. Essa herança institucional permitiu ao PT avançar em diversas políticas mais afeitas ao seu programa, como a expansão das universidades federais sob uma nova política de cotas, uma política séria de preservação ambiental e a expansão do Bolsa Família. </p>
 
@@ -44,5 +44,7 @@ author_profile: true
 <p> Se errar na mão, a equipe de transição pode se ver surpreendida. Afinal, a terceira parte da dinâmica da dívida pública é o custo de refinanciá-la, que depende não só do estoque da dívida, mas também dos juros de mercado, que são diretamente influenciados pela percepção de risco fiscal. </p>
 
 <p> Como ensina o primeiro governo Lula, estabilidade macroeconômica é condição necessária para o progresso social. As escolhas atuais vão se refletir no sucesso ou fracasso do governo que ainda nem começou. </p>
+
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

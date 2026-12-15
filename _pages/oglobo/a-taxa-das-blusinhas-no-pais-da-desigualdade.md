@@ -29,7 +29,7 @@ author_profile: true
 
 <p> Se o novo imposto beneficia os varejistas e industriais nacionais, ele prejudica outro grupo de brasileiros: os consumidores que compram diretamente do exterior. Em termos econômicos, o consumo e bem-estar dessas pessoas sobe quando o preço dos bens que eles consomem cai ou quando eles têm acesso a novos produtos. </p>
 
-<p> Mas seus reflexos vão além da economia. Um grupo de pesquisadores da Universidade Federal de Lavras fez uma pesquisa qualitativa superinteressante, em que entrevistaram 71 mulheres que compram nesses sites. </p>
+<p> Mas seus reflexos vão além da economia. <a href="https://anpad.com.br/uploads/articles/120/approved/80f2f15983422987ea30d77bb531be86.pdf" title="Link do manuscrito do autor">Um grupo de pesquisadores da Universidade Federal de Lavras</a> fez uma pesquisa qualitativa superinteressante, em que entrevistaram 71 mulheres que compram nesses sites. </p>
 
 <p> Uma das entrevistadas diz: “tenho mais opções para escolher.” Outra afirma: “no Brasil é difícil achar roupas bonitas para o meu tamanho.” Uma terceira: “eu quero me sentir parte da sociedade com roupas normais e (o site) proporciona essa inclusão.” A vida de quem compra ali vai ser negativamente impactada pelo imposto. </p>
 
@@ -41,12 +41,14 @@ author_profile: true
 
 <p> A isenção de importações de baixo valor não é exclusividade brasileira. Na China e na Índia, a isenção é de cerca de US$ 10; na Colômbia, de US$ 200; no Equador, de US$ 400; nos Estados Unidos, de US$ 800. </p>
 
-<p> Os economistas Pablo Fajgelbaum (UCLA) e Amit Khandelwal (Yale) estudaram o caso americano e chegaram a algumas conclusões importantes. Usando dados muito detalhados de encomendas, eles mostram que o destino dessas é proporcionalmente maior em bairros de renda mais baixa. O fim da isenção seria, portanto, regressivo: o fardo recairia de forma desproporcional sobre os mais pobres. </p>
+<p> <a href="https://akhandelwal8.github.io/files/wp_DM/DM_post.pdf" title="Link do manuscrito do autor">Os economistas Pablo Fajgelbaum (UCLA) e Amit Khandelwal (Yale) estudaram o caso americano e chegaram a algumas conclusões importantes</a>. Usando dados muito detalhados de encomendas, eles mostram que o destino dessas é proporcionalmente maior em bairros de renda mais baixa. O fim da isenção seria, portanto, regressivo: o fardo recairia de forma desproporcional sobre os mais pobres. </p>
 
 <p> O Brasil tem um limite de isenção que equivale a um oitavo do americano. É mais baixo, portanto, mesmo considerando que nossa renda média é um quarto da dos EUA. Já que se trata de bens baratos de rápido consumo, seria muito surpreendente imaginar que os padrões possam divergir muito daqueles encontrados pelos pesquisadores. </p>
 
 <p> Toda medida tem ganhadores e perdedores. Nesse caso, ela beneficia empresários e trabalhadores dos setores protegidos. Mas ela vai prejudicar os consumidores. E, entre esses, o fardo muito provavelmente deve cair sobre os que em geral pouco consomem. </p>
 
 <p> Agora, importar a baixo custo deve voltar a ser privilégio de poucos, como muitas coisas no país da desigualdade. Vai envolver pegar um avião e encher a mala no exterior, tirando vantagem de uma isenção de importação de mil dólares. Aos que não detêm os meios de locomoção para Miami, sobrará a 25 de Março. </p>
+
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

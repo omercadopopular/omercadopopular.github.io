@@ -33,7 +33,7 @@ author_profile: true
 
 <p> Outro caso, menos famoso, você provavelmente desconhece, é que o Judiciário interfere até na contagem da população oficial dos municípios. Como o Fundo de Participação dos Municípios (FPM) e outros tipos de distribuições de recursos são proporcionais à população dos municípios, as prefeituras têm incentivos para sempre usar as contagens mais favoráveis a si. </p>
 
-<p> E não é sem razão que os prefeitos fazem isso. Um <a href="https://academic.oup.com/restud/article/86/5/1901/5210878" title="Referência acrescentada na republicação">trabalho de ótima qualidade do economista Raphael Corbi</a>, da USP, junto a Elias Papaionnou e Paolo Surico, mostra que municípios que saltam de um intervalo para o outro do FPM acabam tendo um belo estímulo na economia local, gerando novos empregos. </p>
+<p> E não é sem razão que os prefeitos fazem isso. Um trabalho de ótima qualidade do economista Raphael Corbi, da USP, junto a Elias Papaionnou e Paolo Surico, mostra que municípios que saltam de um intervalo para o outro do FPM acabam tendo um belo estímulo na economia local, gerando novos empregos. </p>
 
 <p> Há, atualmente, 29 municípios cuja população é definida por decisão judicial, segundo as notas de rodapé das tabelas do IBGE. Há dois problemas aí. Os juízes não têm o conhecimento técnico dos empregados do IBGE para definir a melhor contagem. E a distribuição de recursos é um jogo em que, para alguém ser beneficiado, outros são prejudicados — o que em economês chamamos de “jogo de soma zero”. </p>
 
@@ -46,7 +46,5 @@ author_profile: true
 <p> Outro dia meu pai me brindou com uma pílula de sabedoria sobre economia política. Ele me disse que, para saber se um lugar é desenvolvido, em geral basta olhar para os canteiros. Não porque a grama e as flores em si digam algo. Mas porque, para cuidar deles, você precisa planejar uma agenda; contratar funcionários; distribuir fundos; fazer análise de custo-benefício; e, enfim, estruturar serviços. </p>
 
 <p> E essa qualidade institucional se constrói no longo prazo, com os vários mecanismos que já discutimos nestas páginas. Não basta uma decisão judicial nem pendurar um cartaz exigindo que a grama cresça. </p>
-
-<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

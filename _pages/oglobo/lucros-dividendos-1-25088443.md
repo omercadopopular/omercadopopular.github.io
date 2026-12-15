@@ -21,7 +21,7 @@ author_profile: true
 
 <p> Do outro lado, há quem diga que se lucros e dividendos não forem tributados criaríamos a jabuticaba da “dupla tributação”. Mas tributar a renda do capital em duas fases (primeiro na empresa e depois na distribuição) é a regra e não a exceção no mundo. </p>
 
-<p> Como mostram Rodrigo Orair e Sérgio Gobetti, técnicos do Ipea especialistas em questões tributárias, em 32 dos 34 países membros da Organização para Cooperação e Desenvolvimento Econômico (OCDE) há tributação em duas fases. Somente dois países (Estônia e Eslováquia) adotam o modelo brasileiro. </p>
+<p> Como mostram <a href="https://ipcig.org/pub/eng/WP136_Taxation_and_distribution_of_income_in_Brazil_new_evidence_from_personal_income_tax_data.pdf" title="Link do manuscrito do autor">Rodrigo Orair e Sérgio Gobetti</a>, técnicos do Ipea especialistas em questões tributárias, em 32 dos 34 países membros da Organização para Cooperação e Desenvolvimento Econômico (OCDE) há tributação em duas fases. Somente dois países (Estônia e Eslováquia) adotam o modelo brasileiro. </p>
 
 <p> Atualmente, o imposto tipicamente pago sobre a renda do capital é próximo de 29%. Com as mudanças propostas pelo Ministério da Economia, que incluem uma redução dos impostos pagos no nível da empresa e o fim da isenção de lucros e dividendos no nível pessoal, ela aumentaria para um valor próximo a 43%, ficando próximo à média da OCDE. </p>
 
@@ -29,7 +29,7 @@ author_profile: true
 
 <p> Durante décadas, boa parte dos economistas acreditava que, no longo prazo, o imposto sobre o capital deveria ser zero. A lógica era a seguinte: como o capital pode se acumular infinitamente e o crescimento da força de trabalho é limitada, taxar (e reduzir) o acúmulo de capital acabaria prejudicando o potencial de crescimento econômico no longo prazo. </p>
 
-<p> Avanços recentes, teóricos e empíricos, apontam numa outra direção. Num influente trabalho publicado no ano passado, Ludwig Straub e Iván Werning demonstraram que, mesmo em teoria, imposto zero sobre o capital só é ótimo em casos muito particulares. Ou seja, não é algo que pode ser facilmente generalizado para a política tributária. </p>
+<p> Avanços recentes, teóricos e empíricos, apontam numa outra direção. Num influente trabalho publicado no ano passado, <a href="https://scholar.harvard.edu/files/straub/files/chamley-judd-revisited_june_2018.pdf" title="Link do manuscrito do autor">Ludwig Straub e Iván Werning</a> demonstraram que, mesmo em teoria, imposto zero sobre o capital só é ótimo em casos muito particulares. Ou seja, não é algo que pode ser facilmente generalizado para a política tributária. </p>
 
 <p> Além disso, no mundo real há distorções que ressaltam a importância de usar o imposto sobre a renda do capital como instrumento de política pública. Um exemplo é a capacidade de determinados indivíduos classificarem artificialmente seus rendimentos como renda do trabalho (salário) ou do capital (lucros) para tomar vantagem de impostos mais baixos. </p>
 
@@ -39,12 +39,12 @@ author_profile: true
 
 <p> E quais serão as consequências econômicas de uma redução no imposto sobre PJ concomitante a um aumento no imposto de PF sobre os mais ricos? Tudo depende de como o projeto for implementado, mas a literatura científica traz algumas sugestões. </p>
 
-<p> Um <a href="https://ericohrn.sites.grinnell.edu/files/DPAD/DPAD_AEJ_Pol.pdf" title="Referência acrescentada na republicação">estudo recente de Eric Ohrn</a> sugere que uma redução no imposto sobre PJ pode aumentar o investimento. Além disso, essa mesma redução pode significar preços mais baixos, já que <a href="https://www.nber.org/papers/w27058" title="Referência acrescentada na republicação">cerca de um terço dos impostos sobre PJ</a> são repassados aos consumidores. </p>
+<p> Um estudo recente de Eric Ohrn <a href="https://www.jstor.org/stable/pdf/26529031.pdf" title="Link do manuscrito do autor">sugere</a> que uma redução no imposto sobre PJ pode aumentar o investimento. Além disso, essa mesma redução pode significar preços mais baixos, já que cerca de um terço dos impostos sobre PJ <a href="https://www.nber.org/system/files/working_papers/w27058/w27058.pdf" title="Link do manuscrito do autor">são repassados aos consumidores</a>. </p>
 
-<p> Ao mesmo tempo, outro trabalho, de Owen Zidar, indica que aumentar impostos de PF sobre os 10% mais ricos tem baixo impacto econômico. Ou seja, há razões para ficar esperançoso com a proposta. </p>
+<p> Ao mesmo tempo, outro trabalho, de Owen Zidar, <a href="https://www.journals.uchicago.edu/doi/full/10.1086/701424?af=R&amp;mobileUi=0" title="Link do manuscrito do autor">indica</a> que aumentar impostos de PF sobre os 10% mais ricos tem baixo impacto econômico. Ou seja, há razões para ficar esperançoso com a proposta. </p>
 
 <p> Há diversos outros aspectos da proposta do governo cuja análise não cabe nesta coluna. A proposta de fim da isenção de lucros e dividendos, contudo, é positiva, apesar de persistirem distorções. Corrigir essas distorções deveria ser o foco do Congresso. </p>
 
-<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

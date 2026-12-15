@@ -43,7 +43,7 @@ author_profile: true
 
 <p> <strong>Auxílio Brasil:</strong> <a href="https://oglobo.globo.com/economia/macroeconomia/auxilio-brasil-fora-do-teto-abre-espaco-para-turbinar-emendas-parlamentares-em-ano-eleitoral-25242498">Benefício fora do teto abre espaço para turbinar emendas parlamentares em ano eleitoral</a> </p>
 
-<p> Há críticas justas ao teto de gastos. A principal é a não separação dos gastos correntes dos investimentos. Ele também poderia ser mais flexível frente a crises ou choques externos. <a href="https://publications.iadb.org/publications/english/document/Growth-Friendly_Fiscal_Rules_Safeguarding_Public_Investment_from_Budget_Cuts_through_Fiscal_Rule_Design_en.pdf" title="Referência acrescentada na republicação">Estudo de Eduardo Cavallo e coautores</a> indica que regras fiscais mais flexíveis preservam o investimento público. </p>
+<p> Há críticas justas ao teto de gastos. A principal é a não separação dos gastos correntes dos investimentos. Ele também poderia ser mais flexível frente a crises ou choques externos. Estudo de Eduardo Cavallo e coautores indica que regras fiscais mais flexíveis preservam o investimento público. </p>
 
 <p> Não há dúvida que o teto era imperfeito. Ao mesmo tempo, é difícil imaginar que o freio imposto aos salários do alto funcionalismo federal ou a reforma da previdência (ambos inequivocamente necessárias restrições aos gastos correntes) teriam ocorrido sem sua existência. </p>
 
@@ -60,7 +60,5 @@ author_profile: true
 <p> <strong>Com juros e inflação:</strong> <a href="https://oglobo.globo.com/economia/bancos-consultorias-ja-esperam-pib-abaixo-de-1-em-ano-eleitoral-25197118">Bancos e consultorias já esperam PIB abaixo de 1% em ano eleitoral</a> </p>
 
 <p> Faleceu o teto de gastos. Hoje, o velório se dá nas mesas que transacionam risco país e câmbio. No futuro, o que ocorrerá com a situação fiscal? É difícil prever, mas é fácil garantir que isso será um dos principais desafios do governo que assumir sob as ruínas do atual. </p>
-
-<p><small><em>Nota do arquivo. O arquivo acrescentou links para estudos citados no texto. As versões disponíveis podem diferir das consultadas à época.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.
