@@ -74,4 +74,4 @@ Fourteen Brazilian press texts and the additional O Globo Mercosul column were v
 
 ## Veja digital excerpt
 
-Author-supplied screenshots verified Carlos Góes’s byline and title for *O que vai acontecer se Trump for Trump*. Screens 1–9 and 13 were transcribed. Screens 10–12 and 14–15 and the referenced trade table remain missing. The issue 2504 reference is a lead for the print edition. The screenshots do not establish the print publication date or pages. The Getty cover photo is credited in the supplied edition and is excluded from the transcription.
+The initial archive contained digital screens 1–9 and 13. The author then supplied the print spread for *O que vai acontecer se Trump for Trump*, confirming 16 November 2016 and pages 76–77. The complete print transcription supersedes the excerpt and includes the original trade chart credited to Unctad. The issue 2504 link is a bibliographic reference. The separately credited Bloomberg/Getty photograph is excluded.
