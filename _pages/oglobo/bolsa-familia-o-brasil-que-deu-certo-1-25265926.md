@@ -20,3 +20,9 @@ author_profile: true
 *Original figures not yet deposited.*
 
 [Back to media page](/media/)
+
+## Published-version source
+
+[Read the external published-text reproduction](https://gilvanmelo.blogspot.com/2021/11/carlos-goes-bolsa-familia-e-o-brasil.html). Second HTML reproduction alongside the previously identified UFRJ PDF. This is a source link, not a locally deposited or publisher-certified full text.
+
+[Source recovery index](/media/oglobo-sources/)
