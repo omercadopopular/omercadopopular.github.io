@@ -13,7 +13,7 @@ author_profile: true
 
 *Edição online publicada por O Globo.*
 
-<p> Em abril de 2020, ao início da hecatombe provocada pela Covid, o ministro Paulo Guedes defendeu o aprofundamento de reformas estruturais como estratégia de combate à vindoura crise. Disse o ministro: “vamos atravessar essa onda e voltaremos com as reformas; a retomada virá por aí”. </p>
+<p> Em abril de 2020, ao início da hecatombe provocada pela Covid, o ministro Paulo Guedes defendeu o aprofundamento de reformas estruturais como estratégia de combate à vindoura crise. <a href="https://exame.com/economia/guedes-diz-que-brasil-ja-estava-decolando-antes-da-crise-do-coronavirus/" title="Link do manuscrito do autor">Disse o ministro</a>: “vamos atravessar essa onda e voltaremos com as reformas; a retomada virá por aí”. </p>
 
 <p> Como Cláudio Ferraz enfatizou nestas páginas há algumas semanas (<a href="https://oglobo.globo.com/economia/claudio-ferraz/reformar-para-crescer-1-25039698">“Reformar para crescer?”</a>), o objetivo das reformas, quando bem feitas, é corrigir distorções provocadas por falhas de mercado ou de regulação e, com isso, aumentar a produtividade de firmas e trabalhadores. </p>
 
@@ -50,5 +50,7 @@ author_profile: true
 <p> Como há maior espaço fiscal e o custo de rolagem da dívida ainda está baixo, um aumento circunstancial de gastos tem riscos menores do que há alguns meses. </p>
 
 <p> O grande filósofo Ortega y Gasset já nos alertava: “eu sou eu e minha circunstância; se não salvo a ela, não me salvo a mim”. Neste caso, a lição de filosofia também vale para a economia. </p>
+
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

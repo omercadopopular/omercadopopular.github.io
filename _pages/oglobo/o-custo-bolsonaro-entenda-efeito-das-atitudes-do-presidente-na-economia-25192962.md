@@ -19,7 +19,7 @@ author_profile: true
 
 <p> <strong>Explicações: </strong><a href="https://oglobo.globo.com/economia/guedes-reconhece-que-barulho-politico-afeta-economia-que-inflacao-esta-em-seu-pior-momento-25192151">Guedes reconhece que 'barulho político' afeta a economia e que inflação está no pior momento</a> </p>
 
-<p> As perdas econômicas ocorridas ano passado são indissociáveis da crise sanitária: países com mais mortes <em>per capita</em> também tiveram mais perdas inesperadas de atividade econômica. O anverso desta mesma moeda é que, do ponto de vista puramente econômico, vacinas devem ser vistas como investimento. </p>
+<p> As perdas econômicas ocorridas ano passado são indissociáveis da crise sanitária: <a href="https://oglobo.globo.com/economia/rejeitar-lockdown-nao-vai-reacender-economia-24923392" title="Link do manuscrito do autor">países com mais mortes <em>per capita</em> também tiveram mais perdas inesperadas de atividade econômica</a>. O anverso desta mesma moeda é que, do ponto de vista puramente econômico, <a href="https://oglobo.globo.com/economia/vacina-como-investimento-25048326" title="Link do manuscrito do autor">vacinas devem ser vistas como investimento</a>. </p>
 
 <p> O governo Bolsonaro falhou na gestão da crise sanitária e, por consequência, prejudicou também a economia. </p>
 
@@ -54,5 +54,7 @@ author_profile: true
 <p> Talvez você tenha dado o benefício da dúvida a este governo. Talvez você só se preocupe com a economia. Mas, passados quase três anos, fica claro que um presidente que gerenciou uma tragédia econômico-sanitária, que gera incerteza quase toda vez que abre a boca e que desde sempre trabalhou para deteriorar as instituições é péssimo para a economia. </p>
 
 <p> A solução é acabar com o custo Bolsonaro antes que Bolsonaro acabe com o Brasil. E o primeiro passo se dá amanhã, dia 12, nas ruas de todo país. </p>
+
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.

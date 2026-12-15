@@ -19,7 +19,7 @@ author_profile: true
 
 <p> Uma delas é o fato de que as mulheres entraram na força de trabalho tardiamente, em comparação aos homens, e só recentemente tem havido convergência nesses indicadores entre os sexos. Como, nas últimas décadas, a tendência de crescimento no emprego feminino tendeu a ser maior do que o masculino, em crises o emprego feminino continuava crescendo. </p>
 
-<p> Os economistas Masao Fukui, Emi Nakamura e Jón Steinsson documentaram que, nos Estados Unidos, esse crescimento do emprego feminino em crises ocorreu até a década de 1990. Nas crises posteriores, o emprego feminino caiu, mas menos do que o masculino. </p>
+<p> Os economistas <a href="https://eml.berkeley.edu/~enakamura/papers/femalelabor.pdf" title="Link do manuscrito do autor">Masao Fukui, Emi Nakamura e Jón Steinsson</a> documentaram que, nos Estados Unidos, esse crescimento do emprego feminino em crises ocorreu até a década de 1990. Nas crises posteriores, o emprego feminino caiu, mas menos do que o masculino. </p>
 
 <p> Outra razão é simplesmente a distribuição setorial das ocupações entre os sexos. Como homens tendem a estar sobrerrepresentados em setores que contraem mais durante recessões, como construção civil e manufatura de bens duráveis, o emprego deles tende a contrair mais durante as crises. </p>
 
@@ -30,7 +30,7 @@ author_profile: true
 
 <p> Por último, existe um efeito de suavização de renda. Quando homens perdem seus empregos, a família perde boa parte de sua renda. Para compensar essa perda, é comum que mulheres que trabalham meio período ou não trabalham busquem trabalhar mais horas, em resposta à perda de renda do marido. </p>
 
-<p> Na recessão da Covid, foi diferente. Como demonstraram Titan Alon e seus coautores, em trabalho recente, na maior parte dos países desenvolvidos o número de horas trabalhadas por mulheres caiu mais do que as horas trabalhadas por homens durante esta crise. </p>
+<p> Na recessão da Covid, foi diferente. Como demonstraram <a href="https://www.nber.org/system/files/working_papers/w27660/w27660.pdf" title="Link do manuscrito do autor">Titan Alon e seus coautores</a>, em trabalho recente, na maior parte dos países desenvolvidos o número de horas trabalhadas por mulheres caiu mais do que as horas trabalhadas por homens durante esta crise. </p>
 
 <p> No Brasil, os dados mostram que a tendência foi similar ao resto do mundo. Segundo os números da Pesquisa Nacional de Amostra de Domicílios do IBGE, a depressão no mercado de trabalho nos últimos dois anos afetou mais as mulheres. </p>
 
@@ -51,5 +51,7 @@ author_profile: true
 <p> A outra lição que fica para o futuro é que, em crises sanitárias, decidir quais setores devem estar abertos ou fechados deve levar em consideração não somente o risco à saúde, mas as consequências sociais, cognitivas e econômicas desses setores. As distorções de gênero que observamos são, também, consequência de termos reaberto bares antes de escolas em boa parte do país. </p>
 
 <p> Essa crise realmente foi diferente, tanto no Brasil como no resto do mundo. Ainda estamos descobrindo todas as suas peculiaridades. Contudo, uma coisa já fica clara: a crise atual é a recessão das mulheres. </p>
+
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de O Globo.
