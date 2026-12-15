@@ -55,6 +55,4 @@ author_profile: true
 
 <p> A solução é acabar com o custo Bolsonaro antes que Bolsonaro acabe com o Brasil. E o primeiro passo se dá amanhã, dia 12, nas ruas de todo país. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

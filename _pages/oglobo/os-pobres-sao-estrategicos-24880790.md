@@ -83,6 +83,4 @@ author_profile: true
           Desta vez, por uma série de acontecimentos fortuitos, escolhemos os pobres como setor estratégico — e a pobreza caiu substancialmente. Esta é a principal lição da pandemia para a política econômica.
          </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

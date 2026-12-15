@@ -35,6 +35,4 @@ author_profile: true
 
 <p><em>* </em><strong>Carlos Góes</strong><em> é Pesquisador-Chefe do Instituto Mercado Popular, mestre em Economia Internacional pela Universidade Johns Hopkins e Doutorando em Economia pela Universidade da Califórnia.</em></p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de InfoMoney.

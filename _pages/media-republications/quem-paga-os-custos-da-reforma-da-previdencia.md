@@ -35,6 +35,4 @@ author_profile: true
 
 <p>A resistência à reforma da Previdência não se justifica por uma suposta preocupação com os mais pobres. Ao contrário, essa resistência utiliza dados falsos para atingir objetivos políticos que nada têm a ver com a proteção dos mais vulneráveis.</p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de Folha de S.Paulo.

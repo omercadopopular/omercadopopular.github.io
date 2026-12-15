@@ -49,6 +49,4 @@ author_profile: true
 
 <p> Agora, importar a baixo custo deve voltar a ser privilégio de poucos, como muitas coisas no país da desigualdade. Vai envolver pegar um avião e encher a mala no exterior, tirando vantagem de uma isenção de importação de mil dólares. Aos que não detêm os meios de locomoção para Miami, sobrará a 25 de Março. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

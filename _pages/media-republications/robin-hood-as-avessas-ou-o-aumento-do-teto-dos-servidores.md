@@ -41,6 +41,4 @@ author_profile: true
 
 <p> <strong>Carlos Góes é pesquisador-chefe do Instituto Mercado Popular.</strong> </p> 
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de Valor Econômico.

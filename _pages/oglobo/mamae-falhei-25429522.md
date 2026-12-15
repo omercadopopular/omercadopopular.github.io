@@ -45,6 +45,4 @@ author_profile: true
 
 <p> É importante sempre lembrar que o machismo não consiste só de exemplos extremos, mas de questões diuturnas e normas sociais que impõem padrões de gênero assimétricos. Quanto mais isso ficar claro, mais fácil será avançar no sentido de uma sociedade mais justa e mais próspera. Na qual nossas filhas sejam mais livres para escolher e nossos filhos não tenham que dizer, como o deputado: “mamãe, falhei.” </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

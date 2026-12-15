@@ -52,6 +52,4 @@ author_profile: true
 
 <p> Essa crise realmente foi diferente, tanto no Brasil como no resto do mundo. Ainda estamos descobrindo todas as suas peculiaridades. Contudo, uma coisa já fica clara: a crise atual é a recessão das mulheres. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

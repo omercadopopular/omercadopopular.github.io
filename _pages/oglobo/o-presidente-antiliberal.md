@@ -41,6 +41,4 @@ author_profile: true
 
 <p> A verdade é que Bolsonaro — em sua história e seu governo — pouco tem a ver com a tradição liberal. Mas, como outros líderes autoritários, ele contou com a cumplicidade de alguns tantos liberais pela metade que, sedentos de poder, morrerão politicamente abraçados com o presidente antiliberal. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

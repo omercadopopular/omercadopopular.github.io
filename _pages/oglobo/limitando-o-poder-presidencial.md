@@ -43,6 +43,4 @@ author_profile: true
 
 <p> O objetivo de limitar o poder presidencial é legítimo e está na base de boa parte das democracias liberais. Faz sentido votar no candidato sujeito aos maiores limites externos a seu poder. Mas, no equilíbrio de forças atual, a tese mencionada no começo do artigo não parece se sustentar. Na realidade, o contrário parece ser verdade. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

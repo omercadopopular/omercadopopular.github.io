@@ -87,6 +87,4 @@ author_profile: true
           A nova economia do salário mínimo conta duas histórias paralelas: como o consenso científico pode evoluir à luz de evidência de melhor qualidade; e como isso pode influenciar positivamente a construção de políticas públicas melhor informadas.
          </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

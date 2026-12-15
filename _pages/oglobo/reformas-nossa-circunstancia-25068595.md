@@ -51,6 +51,4 @@ author_profile: true
 
 <p> O grande filósofo Ortega y Gasset já nos alertava: “eu sou eu e minha circunstância; se não salvo a ela, não me salvo a mim”. Neste caso, a lição de filosofia também vale para a economia. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

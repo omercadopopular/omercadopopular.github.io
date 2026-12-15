@@ -37,6 +37,4 @@ author_profile: true
 
 <p><em><strong>*Carlos Góes </strong>é pesquisador-chefe do Instituto Mercado Popular e doutorando em economia pela Universidade da Califórnia. Foi assessor econômico especial da Presidência da República e pesquisador do Fundo Monetário Internacional</em></p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de Exame.

@@ -45,6 +45,4 @@ author_profile: true
 
 <p> Há diversos outros aspectos da proposta do governo cuja análise não cabe nesta coluna. A proposta de fim da isenção de lucros e dividendos, contudo, é positiva, apesar de persistirem distorções. Corrigir essas distorções deveria ser o foco do Congresso. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.

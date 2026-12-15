@@ -45,6 +45,4 @@ author_profile: true
 
 <p> Como ensina o primeiro governo Lula, estabilidade macroeconômica é condição necessária para o progresso social. As escolhas atuais vão se refletir no sucesso ou fracasso do governo que ainda nem começou. </p>
 
-<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
-
 Reprodução pelo autor por cortesia de O Globo.
