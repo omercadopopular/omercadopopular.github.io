@@ -71,3 +71,7 @@ These records preserve publisher and alternate-source links while permission for
 ## Brazilian republication update
 
 Fourteen Brazilian press texts and the additional O Globo Mercosul column were verified and republished. The two Valor analytical graphics and the O Globo Mercosul trade graphic are included, and the Folha pandemic column links directly to the original interactive graphic. Third-party editorial photography is excluded. The Veja Trump title remains the outstanding Brazilian item with no verified publisher edition in the existing press list. The HuffPost Brasil edition of the outsourcing text and the RI.net.br archival lead remain unresolved. The Mercado Popular edition of the outsourcing text has been archived under its own imprint.
+
+## Veja digital excerpt
+
+Author-supplied screenshots verified Carlos Góes’s byline and title for *O que vai acontecer se Trump for Trump*. Screens 1–9 and 13 were transcribed. Screens 10–12 and 14–15 and the referenced trade table remain missing. The issue 2504 reference is a lead for the print edition. The screenshots do not establish the print publication date or pages. The Getty cover photo is credited in the supplied edition and is excluded from the transcription.
