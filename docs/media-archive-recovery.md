@@ -1,0 +1,29 @@
+# Media archive recovery audit — 14 December 2026
+
+## Scope and verified state
+
+- Baseline `_pages/media.md`: 86 op-ed records, including 66 O Globo columns, 7 Folha records, 3 No Se Mancha records, 2 Valor records, 2 Veja records and 6 other entries. All 66 O Globo records already have local archive links.
+- This branch adds one missing Folha article, bringing the catalog to 87 entries, and corrects the publisher-confirmed date for the Folha pension-reform article.
+- The local O Globo archive consists of linked bibliographic records; five sampled files explicitly have no article text. The other bodies were not individually certified. O Globo denied direct access to automated web retrieval, so original URLs inherited from the website are not newly certified.
+- The external Mercado Popular author index reports 75 records. It is separate from the op-ed catalog: do not add counts mechanically. The archive may include duplicates, variants, coauthors and metadata-only or misattributed items. Selected records were opened, but the whole corpus has not been individually audited.
+- The Veja print citation is unresolved: the cited issue number 2504 corresponds to 16 November 2016, not February 2017. Preserve both clues and verify pages 76–77 against the physical/digital issue. A cover/issue reference is not an article link.
+
+## Recovery sources
+
+Four O Globo clipping leads were located. The 15 June 2024 printed newspaper page was visually verified; the other three were found in indexed clipping results but direct PDF retrieval was unsuccessful. A clipping link is not a license to reproduce the PDF or article.
+
+The canonical article pages for The Conversation, VoxEU, the World Bank blog and three No Se Mancha entries were opened. The Conversation provides a CC BY-ND republication workflow with attribution, a backlink and a page-specific counter: https://theconversation.com/us/republishing-guidelines. Use its official republication export and verify the article's license. Do not import third-party images without clearance.
+
+## Ledger
+
+`media-archive-recovery.csv` contains 87 rows (one per catalogued op-ed) and original URL, local record URL, identified external source, source validation, local-body status and reuse status. It excludes third-party press coverage and the 75-record supplemental author index. URLs inherited from the existing site are not automatically verified links. Dates with month precision are retained rather than fabricated.
+
+## Completing the full-text archive
+
+1. Collect the author's submitted/final manuscripts from the original files or sent email attachments, and request a complete publication index and authorized copies from publishers as needed. Obtain explicit permission or identify retained rights, particularly where publisher contracts may limit republication.
+2. Match by title, byline, date, canonical URL and edition; compare text with the published version where available. Preserve Portuguese accents, links, tables, figure captions and corrections; distinguish the author's manuscript from the version of record.
+3. Store only authorized reusable text and independently cleared figures in the website. For every record capture source, version, date precision, rights basis, coauthors, provenance, and validation status. Use existing local permalinks; do not create duplicate pages for renamed headlines.
+4. Render a full-text archive link only after an actual body has been deposited and verified. Otherwise render a clearly labeled bibliographic record and, if known, an external reading/clipping link. No generated reconstruction should be represented as verbatim text.
+5. Validate unique titles/URLs/permalinks, links, dates, attribution, status/body consistency and the Jekyll build before deploying. Keep interviews and research coverage separate unless author-written. The existing coverage section has some duplicated/misdirected links needing a separate audit.
+
+This is a source-discovery and bibliography update, not a complete full-text restoration. No publisher text has been copied into the public repository and no production deployment is intended by this draft.
