@@ -35,3 +35,18 @@ The dedicated [O Globo source ledger](oglobo-published-sources.csv) supersedes t
 ## Further source-recovery pass (14 December 2026)
 
 The current O Globo ledger supersedes all earlier counts. One omitted column, *O velho Mercosul no ano novo* (30 December 2023), was identified with a complete-looking HTML reproduction. Two previously unresolved bodies were directly opened: *Os pobres são estratégicos* (mobile page) and *Lula e o xadrez geoeconômico* (desktop query variant reached through a daily archive). The current 67 records comprise 36 apparently complete published versions, six additional newspaper-source leads, four related author-written thread/author-index leads only, and 21 not located. One of the six newspaper leads (*Risco fiscal*) also has an explicit author-written summary. The canonical publisher URL for the newly discovered column remains unverified. The separate HTML copy of *Bolsa Família é o Brasil que deu certo* provides a second source. Author-written social-media variants are not the newspaper text. All local full-text deposits remain separate from external availability: these updates record provenance and accessible sources, not verbatim republication. The Jekyll build and publication-rights checks remain outstanding.
+
+## Authenticated O Globo web-edition audit
+
+[The publisher audit](oglobo-authenticated-web-audit.csv) records all 66 original URLs from the recovery ledger. The signed-in browser displayed a headline, publication date and body for 60 entries, including 24 observed redirects. The media page uses the observed destinations and publisher citations. The audit retains the original URL for each entry. Paragraph counts are DOM observations and do not certify textual equivalence with print, manuscripts or third-party copies. Captioned article figures were counted separately from recommendation images. The two legacy layouts still need a figure and caption review.
+
+Six entries still need a publisher URL or usable publisher copy. Public searches by title and checks of publisher navigation did not produce a verified replacement.
+
+- A loteria do nascimento determina o tamanho de nossos sonhos. The prior ledger records a reproduction under the headline “O direito de sonhar.”
+- Ciência e política pública. The prior ledger records an external reproduction.
+- Olimpíada e Copa no Brasil valeram a pena? No alternate text is recorded.
+- Falta de bom Censo. The [CNJ clipping index](https://www.cnj.jus.br/wp-content/uploads/2021/05/Clipping-CNJ-08052021.pdf#page=59) identifies the column. The prior ledger also records an external reproduction.
+- Rejeitar ‘lockdown’ não vai reacender a economia. The prior ledger records an external reproduction.
+- A nova economia do salário mínimo. The prior ledger records an external reproduction.
+
+For each authorized archive addition, record the edition (publisher web, publisher print or author manuscript), source URL or supplied filename, publication date when applicable, and scope of republication permission. Record figure and caption permissions alongside the individual assets. A subscription establishes access to the web edition. The current draft contains citation and provenance updates pending receipt of reusable copies or confirmation of the scope of permission.
