@@ -11,7 +11,7 @@ author_profile: true
 
 *Edição publicada online.*
 
-<p>Políticos e colunistas têm repetido um número para firmar sua oposição à <a href="https://www1.folha.uol.com.br/mercado/2019/07/veja-10-mudancas-na-previdencia-pelo-texto-base-da-reforma-aprovado-na-camara.shtml">reforma da Previdência</a>: mais de 80% da economia gerada viria de quem ganha até dois salários mínimos (SM). Em distintos matizes, a utilização desse dado para argumentar uma suposta regressividade da proposta apareceu em comentários de <a href="https://mobile.twitter.com/cirogomes/status/1148724677797384192?lang=en">Ciro Gomes</a>, <a href="https://mobile.twitter.com/gleisi/status/1146850686770077696">Gleisi </a><a href="https://mobile.twitter.com/gleisi/status/1146850686770077696">Hoffmann</a> e mesmo em texto que o economista Thomas Piketty assinou sobre a reforma. Mas há um problema: o dado é falso.</p>
+<p>Políticos e colunistas têm repetido um número para firmar sua oposição à <a href="https://www1.folha.uol.com.br/mercado/2019/07/veja-10-mudancas-na-previdencia-pelo-texto-base-da-reforma-aprovado-na-camara.shtml">reforma da Previdência</a>: mais de 80% da economia gerada viria de quem ganha até dois salários mínimos (SM). Em distintos matizes, a utilização desse dado para argumentar uma suposta regressividade da proposta apareceu em comentários de <a href="https://mobile.twitter.com/cirogomes/status/1148724677797384192?lang=en">Ciro Gomes</a>, <a href="https://mobile.twitter.com/gleisi/status/1146850686770077696">Gleisi </a><a href="https://mobile.twitter.com/gleisi/status/1146850686770077696">Hoffmann</a> e mesmo em <a href="https://www.valor.com.br/opiniao/6339199/quem-interessa-aumentar-desigualdade" title="Link do manuscrito do autor">texto que o economista Thomas Piketty assinou</a> sobre a reforma. Mas há um problema: o dado é falso.</p>
 
 <p>O erro dessa análise é tomar a parte pelo todo: como a maior parte da economia vem do regime de aposentadoria dos trabalhadores do setor privado (RGPS), em que a aposentadoria média é baixa, conclui-se que ela vem dos mais pobres. Ela ignora que a reforma preserva os benefícios daqueles que recebem menos.</p>
 
@@ -34,5 +34,7 @@ author_profile: true
 <p>Algumas das objeções da oposição ao projeto original tinham mérito —mudanças no BPC, na aposentadoria rural e no tempo mínimo de contribuição para quem se aposenta por idade prejudicavam os mais vulneráveis. Contudo virtualmente todas essas objeções foram incorporadas ao projeto aprovado pela Câmara, tornando-o socialmente mais justo.</p>
 
 <p>A resistência à reforma da Previdência não se justifica por uma suposta preocupação com os mais pobres. Ao contrário, essa resistência utiliza dados falsos para atingir objetivos políticos que nada têm a ver com a proteção dos mais vulneráveis.</p>
+
+<p><small><em>Nota do arquivo. O texto segue a edição publicada. Os links identificados como “Link do manuscrito do autor” foram recuperados do manuscrito.</em></small></p>
 
 Reprodução pelo autor por cortesia de Folha de S.Paulo.

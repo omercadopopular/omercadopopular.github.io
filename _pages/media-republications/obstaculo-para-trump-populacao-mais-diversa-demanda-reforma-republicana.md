@@ -7,7 +7,9 @@ author_profile: true
 
 **Original em Folha de S.Paulo:** [Ler no veículo](http://temas.folha.uol.com.br/america-partida/demografia-e-eleicoes/obstaculo-para-trump-populacao-mais-diversa-demanda-reforma-republicana.shtml)
 
-**Carlos Góes**
+**Carlos Góes · 04/11/2016**
+
+<small>Data conforme a lista de publicações do autor.</small>
 
 *Edição publicada online.*
 
