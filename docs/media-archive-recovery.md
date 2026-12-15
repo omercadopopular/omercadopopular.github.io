@@ -67,3 +67,7 @@ The Conversation article was republished from its publisher-provided CC BY-ND em
 - The bibliography lists *Para além do Paraguai: porque o Brasil não deve inaugurar uma era intervencionista* in RI.net.br on 26 June 2012. The original text and figures remain unlocated.
 
 These records preserve publisher and alternate-source links while permission for each edition and its graphics is checked.
+
+## Brazilian republication update
+
+Fourteen Brazilian press texts and the additional O Globo Mercosul column were verified and republished. The two Valor analytical graphics and the O Globo Mercosul trade graphic are included, and the Folha pandemic column links directly to the original interactive graphic. Third-party editorial photography is excluded. The Veja Trump title remains the outstanding Brazilian item with no verified publisher edition in the existing press list. The HuffPost Brasil edition of the outsourcing text and the RI.net.br archival lead remain unresolved. The Mercado Popular edition of the outsourcing text has been archived under its own imprint.
