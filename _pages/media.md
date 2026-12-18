@@ -1,9 +1,14 @@
 ---
-layout: archive
-title: "Media"
+layout: scholar
+title: "Public Writing"
 permalink: /media/
-author_profile: true
 ---
+
+## Search archived columns
+
+<div id="archive"></div>
+
+## Complete media list
 
 1. [Research references in the media](#research-references-in-the-media)
 2. [Interviews](#interviews) 

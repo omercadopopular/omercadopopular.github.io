@@ -1,8 +1,7 @@
 ---
-layout: archive
+layout: scholar
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
 ---
 # International Trade Theory and Policy, Econ 2181, Undergraduate (George Washington University)
 

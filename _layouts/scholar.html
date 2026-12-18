@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} | Carlos Góes</title>
+<meta name="description" content="{{ page.excerpt | default: page.title | strip_html | truncate: 160 | escape }}">
+<link rel="canonical" href="https://www.carlosgoes.com{{ page.url }}">
+<link rel="stylesheet" href="/assets/scholar.css">
+<script defer src="/assets/scholar.js"></script>
+</head>
+<body>
+<header><a class="brand" href="/">Carlos Góes</a>
+<nav aria-label="Main">
+<a href="/research/">Research</a>
+<a href="/teaching/">Teaching</a>
+<a href="/tools/">Data &amp; Tools</a>
+<a href="/media/">Public Writing</a>
+<a href="/cv/">CV</a>
+<a href="/pt/" lang="pt">PT</a>
+</nav></header>
+<main>
+{% unless page.url == "/" or page.url == "/pt/" %}<h1>{{ page.title | escape }}</h1>{% endunless %}
+{{ content }}
+</main>
+<footer><span>Carlos Góes &nbsp; / &nbsp; Washington, DC</span>
+<a href="mailto:cgoes@worldbankgroup.org">cgoes@worldbankgroup.org</a>
+<a href="https://www.linkedin.com/in/carlosgoes/">LinkedIn</a>
+<a href="https://github.com/omercadopopular">GitHub</a></footer>
+</body></html>

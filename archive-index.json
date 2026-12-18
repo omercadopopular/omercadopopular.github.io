@@ -1,0 +1,9 @@
+---
+layout: null
+---
+{% assign records = site.pages | concat: site.documents | where_exp: "item", "item.url contains '/media/archive/'" %}
+[
+{% for item in records %}
+{"url":{{ item.url | jsonify }},"title":{{ item.title | jsonify }},"body":{{ item.content | strip_html | strip | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]
